@@ -1,14 +1,14 @@
 import OpenAI from 'openai';
 
-export const LLM_MODEL = 'Qwen/Qwen3-32B';
+export const LLM_MODEL = 'gemini-3.5-flash-lite';
 
 let client: OpenAI;
 
 export const getClient = (): OpenAI => {
   if (!client) {
     client = new OpenAI({
-      baseURL: 'https://api.tokenfactory.nebius.com/v1/',
-      apiKey: process.env.NEBIUS_API_KEY!,
+      baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
+      apiKey: process.env.GEMINI_API_KEY!,
     });
   }
   return client;

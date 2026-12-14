@@ -9,7 +9,7 @@ services:
     environment:
       MONGO_URI: ${MONGO_URI}
       JWT_SECRET: ${JWT_SECRET}
-      NEBIUS_API_KEY: ${NEBIUS_API_KEY}
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
       NODE_ENV: production
     depends_on:
       - mongo

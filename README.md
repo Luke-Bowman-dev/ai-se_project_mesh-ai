@@ -2,7 +2,7 @@
 
 A full-stack AI assistant app. Users can upload documents to a
 knowledge base and query them through a chat interface. Utilizes
-RAG via MongoDB and OpenAI.
+RAG via MongoDB and Google Gemini (via the OpenAI SDK).
 
 **Live:** <https://meshai.yourdigitaldoc.com/>
 
@@ -32,7 +32,7 @@ Prerequisites: Node.js 20+, Docker
 | Variable         | Description                                   |
 | ---------------- | --------------------------------------------- |
 | `JWT_SECRET`     | Secret key used to sign authentication tokens |
-| `NEBIUS_API_KEY` | API key for the Nebius AI service             |
+| `GEMINI_API_KEY` | API key for Google AI Studio (Gemini)         |
 | `MONGO_URI`      | MongoDB connection string                     |
 | `SITE_ADDRESS`   | Domain name used by Caddy (production only)   |
 
